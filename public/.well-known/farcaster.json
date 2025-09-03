@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "ClaimSnap",
+    "subtitle": "Built with Zara",
+    "description": "ClaimSnap is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://9d83aafd83c44aec9f8335944816198c-52ym-4g9crtoia-vistara.vercel.app",
+    "splashImageUrl": "https://9d83aafd83c44aec9f8335944816198c-52ym-4g9crtoia-vistara.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://9d83aafd83c44aec9f8335944816198c-52ym-4g9crtoia-vistara.vercel.app/image.png",
+    "tagline": "ClaimSnap",
+    "screenshotUrls": [
+      "https://9d83aafd83c44aec9f8335944816198c-52ym-4g9crtoia-vistara.vercel.app/screenshot.png",
+      "https://9d83aafd83c44aec9f8335944816198c-52ym-4g9crtoia-vistara.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://9d83aafd83c44aec9f8335944816198c-52ym-4g9crtoia-vistara.vercel.app/api/webhook"
+  }
+}
