@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 224 12% 95%;
+    --accent: 160 70% 40%;
+    --primary: 220 80% 45%;
+    --surface: 220 15% 98%;
+    --text-primary: 220 15% 15%;
+    --text-secondary: 220 15% 35%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-gradient-to-br from-purple-900 via-purple-800 to-purple-700 min-h-screen;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+
+  .glass-card {
+    @apply bg-white/10 backdrop-blur-lg border border-white/20 rounded-lg shadow-card;
+  }
+
+  .glass-sidebar {
+    @apply bg-purple-900/50 backdrop-blur-lg border-r border-white/10;
+  }
+
+  .neon-glow {
+    @apply shadow-glow;
+  }
+}
+
+@layer components {
+  .display {
+    @apply text-4xl font-semibold text-white;
+  }
+  
+  .heading {
+    @apply text-2xl font-bold text-white;
+  }
+  
+  .body {
+    @apply text-base font-normal text-white/70 leading-7;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-white font-medium px-6 py-3 rounded-md hover:bg-accent/90 transition-all duration-150 shadow-md hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply bg-white/10 text-white font-medium px-6 py-3 rounded-md hover:bg-white/20 transition-all duration-150 border border-white/20;
+  }
+
+  .metric-card {
+    @apply glass-card p-6 hover:neon-glow transition-all duration-250;
+  }
+
+  .sidebar-item {
+    @apply flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/10 rounded-md transition-all duration-150 cursor-pointer;
+  }
+
+  .sidebar-item.active {
+    @apply text-white bg-white/20;
+  }
+}
